@@ -1,0 +1,1 @@
+Because we're using a custom stylesheet, the navigation bar is a very annoying thing to work with - it might not play nicely to the rest of React.
