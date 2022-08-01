@@ -39,3 +39,7 @@ Inside the `styles` folder is both style code for the Argon template and our cus
 | `theme/react/`               | **Do NOT edit files here.** Styles to get certain React libraries to play nice with Argon. |
 | `theme/main.scss`            | **Do NOT edit this.** File that makes sure our custom styles play nice with Argon. |
 | `theme/custom/`              | All our custom overrides for Argon (e.g. our custom pastel colour scheme). |
+
+When adding styles, be sure to put them in the correct place. Below is a rough guide for where (and how) to add styles:
+- If you're changing up the styles to a Reactstrap component, put them in `theme/custom`. Look for a file in `theme/argon-design-system` that handles a similar section of Reactstrap and edit styles in the same file, but on `theme/custom` (e.g. if you're editing styles for the navigation bar, look for a file in `theme/argon-design-system` that handles the navbar, most likely `navbar.scss`, and edit `theme/custom/navbar.scss`).
+- If you're adding styles to a custom component in the `components` folder, you will need to make a file in `modules/` and put styles in there. This is because of NextJS's style importing rules. Once you've added your styles, you will need to follow the guide [here](https://nextjs.org/docs/basic-features/built-in-css-support#adding-component-level-css).
